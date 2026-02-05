@@ -1,0 +1,66 @@
+:root {
+  --slidev-theme-primary: #f97316;
+}
+
+.slidev-layout h1 {
+  font-size: 2.25rem !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  letter-spacing: -0.02em;
+}
+
+.slidev-layout h1 + p {
+  margin-top: 0.25rem;
+}
+
+.slidev-layout ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.slidev-layout ul li {
+  line-height: 1.5;
+}
+
+.slidev-layout ul li::marker {
+  color: #f97316;
+}
+
+.slidev-layout table {
+  font-size: 0.95rem;
+}
+
+.slidev-layout table th {
+  background: rgba(249, 115, 22, 0.1);
+  font-weight: 600;
+}
+
+.slidev-layout table td,
+.slidev-layout table th {
+  padding: 0.6rem 1rem;
+}
+
+.callout {
+  padding: 1rem 1.25rem;
+  border-radius: 0.5rem;
+  border-left-width: 4px;
+  border-left-style: solid;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.callout-red {
+  border-color: #ef4444;
+  background: rgba(239, 68, 68, 0.08);
+}
+
+.callout-green {
+  border-color: #22c55e;
+  background: rgba(34, 197, 94, 0.08);
+}
+
+.callout-yellow {
+  border-color: #eab308;
+  background: rgba(234, 179, 8, 0.08);
+}
